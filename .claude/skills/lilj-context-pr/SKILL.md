@@ -32,7 +32,7 @@ Script: [`.github/scripts/context-check.sh`](../../../.github/scripts/context-ch
 - If anything outside `docs/` changed, `PROJECT_CONTEXT.md` must appear in the diff (the script does not validate §12/§13 wording).
 - Docs-only diff passes without touching context.
 
-This PR adds `CLAUDE.md` and `.claude/skills/` — non-`docs/` paths — so **PROJECT_CONTEXT.md must be updated**.
+When the diff includes paths outside `docs/` (for example repo root agent files or `.claude/`), **PROJECT_CONTEXT.md must be updated**.
 
 ## skip-context label
 

@@ -39,10 +39,11 @@ CI runs the parallel/sharded design in [`.github/workflows/story-v2-verify.yml`]
 
 ## Chrome / overlap / journey locally
 
-Browser checks need Chrome (`google-chrome`, `google-chrome-stable`, `chromium`, or `CHROME_PATH`). Before Chrome steps:
+Browser checks launch Chrome from the npm scripts; they do **not** pass `--use-mock-keychain` or `--password-store=basic`. The workable route is `CHROME_PATH` pointing at a **wrapper binary** that starts the real browser with both flags (and forwards other args). Without that wrapper, mark the browser step **NOT RUN** and say why.
 
-1. Use a **fresh worktree** from latest `main` (see **chrome-worktree-gate** and **git-worktree-from-main** by name).
-2. Launch Chrome with **`--use-mock-keychain`** and **`--password-store=basic`**. If either is missing, mark the step **NOT RUN** and say why.
+[`story-v2-check.mjs`](../../../site/scripts/story-v2-check.mjs) and [`story-v2-screenshots.mjs`](../../../site/scripts/story-v2-screenshots.mjs) use only `CHROME_PATH` or the default `/usr/bin/google-chrome-stable`. Other browser scripts search a short list of absolute paths when `CHROME_PATH` is unset. **Set `CHROME_PATH` if the default binary is missing** on your machine.
+
+Use a **fresh worktree** from latest `main` before local Chrome steps (see **chrome-worktree-gate** and **git-worktree-from-main** by name).
 
 For before/after UI evidence use **ui-before-after-evidence** by name. For layout/a11y/SEO read-only audits use **web-quality-audit** by name. For React/Next patterns in the Vite app use **react-next-conventions** by name where applicable.
 

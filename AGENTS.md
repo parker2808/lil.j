@@ -36,3 +36,7 @@ Every existing gate and ban remains mandatory: green CI, review with no P0–P2 
 ## PRs
 - Use a `<type>/<topic>` branch, one PR, a plain-sentence title, and merge commits. Never merge or deploy to `main`; Parker merges only after explicitly saying “merge”.
 - Every PR with changes outside `docs/` must update `PROJECT_CONTEXT.md` §12 status and §13 changelog. `context-check` checks the file update, not those sections; `skip-context` bypasses it.
+
+## Skills
+
+Optional task playbooks live in [`.claude/skills/`](.claude/skills/). Read [CLAUDE.md](CLAUDE.md) for the entry order. Skills summarize how to use existing rules, scripts, and docs; they do not override anything in this file.

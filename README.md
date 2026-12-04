@@ -168,7 +168,7 @@ Saved progress is `lilj.progress.v1`: the current step, the furthest step unlock
 
 The task-scoped [full decision authority rule](./AGENTS.md#full-decision-authority) applies only when Parker assigns it; all existing review, privacy, CI, and deployment gates still apply.
 
-Task-specific playbooks live under [`.claude/skills/`](./.claude/skills/) (see also [CLAUDE.md](./CLAUDE.md)).
+Task-specific playbooks live under [`.agents/skills/`](./.agents/skills/) ([`.claude/skills/`](./.claude/skills/) symlinks there for Claude Code; see [CLAUDE.md](./CLAUDE.md) and [AGENTS.md](./AGENTS.md#skills)).
 
 ## Editing the story
 

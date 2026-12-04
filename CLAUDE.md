@@ -6,6 +6,6 @@ Local checks, browsers, and CI expectations are listed in [AGENTS.md — Stack a
 
 `main` auto-deploys. Never merge or deploy without Parker's explicit **merge**. One task branch, one PR.
 
-Repo-specific skills: [`.claude/skills/`](.claude/skills/) — use when a skill matches the task; they wrap existing docs and scripts and do not grant extra authority.
+Skills: see [AGENTS.md — Skills](AGENTS.md#skills).
 
 Do not add `.claude/settings.json` in this repo unless Parker asks.

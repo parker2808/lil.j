@@ -39,4 +39,14 @@ Every existing gate and ban remains mandatory: green CI, review with no P0–P2 
 
 ## Skills
 
-Optional task playbooks live in [`.claude/skills/`](.claude/skills/). Read [CLAUDE.md](CLAUDE.md) for the entry order. Skills summarize how to use existing rules, scripts, and docs; they do not override anything in this file.
+- **Repo-local skills:** `.agents/skills/<name>/SKILL.md` (Agent Skills standard). `.claude/skills` is a **relative symlink** to `../.agents/skills` for Claude Code only; do not treat it as a second canonical tree.
+- **Core skills (user-level):** `~/.agents/skills`. `~/.claude/skills` and `~/.cursor/skills` should point at the same tree (symlink or copy).
+- **How to load:** When your agent has a skill loader, use it when a skill description matches the task. Otherwise open the `SKILL.md` path directly.
+- **Authority:** Skills never override this file or repo gates; skills are not authority or proof of live state.
+- **CLAUDE.md:** Points to `AGENTS.md` only; keep Claude-specific permissions there, not duplicate Skills wording.
+
+| Skill | Use |
+| --- | --- |
+| `lilj-content-facts` | Edit or review `site/content.json` VI/EN copy and scene data safely |
+| `story-v2-qa` | Run or report Story V2 checks from Stack and checks |
+| `lilj-context-pr` | Branch, `PROJECT_CONTEXT` updates, and `context-check` for PRs |

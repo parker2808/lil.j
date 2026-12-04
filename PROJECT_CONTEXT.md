@@ -116,6 +116,7 @@ Rules (docs/story-v2/implementation.md): memory/scratch/letters have a "later" a
 7. **Skip deferred items (§12a).** Don't work on anything outside the 15 Story V2 scenes unless Parker asks (decision 2026-10-30).
 
 ## 12. Current status and open items (as of 2026-10-31)
+- **2026-12-04 — Agent docs (branch `docs/agent-presentation-skills`):** Root [README.md](README.md) adds a Start here table; [docs/README.md](docs/README.md) indexes documentation; [CLAUDE.md](CLAUDE.md) is the Claude entry point; [AGENTS.md](AGENTS.md) links optional [`.claude/skills/`](.claude/skills/) playbooks (`lilj-content-facts`, `story-v2-qa`, `lilj-context-pr`). No site behavior or `content.json` changes.
 - 2026-11-18: The Story V2 journey check now fixes both clocks for its pre-unlock assertion; browser behavior and the at/after-unlock assertions are unchanged.
 - **Git guardrails and canonical agent rules (branch `chore/guardrails-agents-md`, 2026-10-31):** `AGENTS.md` consolidates the rules; `AGENT_RULES.md` points to it. `docs/LESSONS.md` records three workflow lessons. A documented pre-commit hook blocks `main`/`master` commits and scans staged changes when Gitleaks is installed; CI runs Gitleaks on PRs and `main` pushes.
 - **Dev mode flag and server-time lock (branch `feat/dev-mode-flag`, 2026-10-31):** Parker asked for a Vercel variable to enable dev mode, unset meaning off, and for the lock to use server time so a changed device date cannot open it. After merge `?dev=1` stops working on Production until `VITE_DEV_MODE=true` is set there; Parker should set it on Preview for testing.
@@ -143,6 +144,7 @@ Parker's decision (2026-10-30): anything not shown in the 15 Story V2 scenes (§
 
 ## 13. Changelog
 
+- 2026-12-04: Add CLAUDE.md, docs/README.md, README Start here table, AGENTS.md Skills pointer, and three `.claude/skills/` playbooks for content facts, Story V2 QA, and PR/context hygiene. Docs only.
 - 2026-11-18: Document Parker’s task-scoped full decision authority in AGENTS.md and link it from the README; all existing gates remain mandatory. No runtime change.
 
 Older and full entries: `docs/CHANGELOG_ARCHIVE.md` (read only when needed).

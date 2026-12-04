@@ -6,6 +6,19 @@ A private birthday website for J. It stays behind a countdown until midnight on 
 
 The Vietnamese title is *Đến những vì sao cũng biết tên em*. English is the default language. A VI / EN switch in the header changes every line.
 
+## Start here
+
+| Resource | Purpose |
+| --- | --- |
+| [AGENTS.md](./AGENTS.md) | Canonical agent rules, checks, and PR policy |
+| [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) | Verified facts, status, and changelog |
+| [docs/README.md](./docs/README.md) | Index of documentation under `docs/` |
+| [docs/LESSONS.md](./docs/LESSONS.md) | Workflow lessons (append after each task) |
+| [site/README.md](./site/README.md) | Site app layout, scripts, and local commands |
+| [docs/story-v2/implementation.md](./docs/story-v2/implementation.md) | Story V2 implementation contract |
+| [docs/story-v2/acceptance.md](./docs/story-v2/acceptance.md) | Story V2 acceptance matrix |
+| [docs/story-v2-qa/](./docs/story-v2-qa/) | QA screenshots and reports |
+
 ## The idea
 
 The page is a gift, not a product with accounts. Before the birthday it shows only a countdown. After midnight it asks for a nickname, then walks through the story one step at a time. Nothing in the path is a menu. You move forward when the moment is finished, and you can step back only as far as you have already opened.
@@ -154,6 +167,8 @@ Saved progress is `lilj.progress.v1`: the current step, the furthest step unlock
 ## Agent rules
 
 The task-scoped [full decision authority rule](./AGENTS.md#full-decision-authority) applies only when Parker assigns it; all existing review, privacy, CI, and deployment gates still apply.
+
+Task-specific playbooks live under [`.claude/skills/`](./.claude/skills/) (see also [CLAUDE.md](./CLAUDE.md)).
 
 ## Editing the story
 

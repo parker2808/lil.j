@@ -116,6 +116,7 @@ Rules (docs/story-v2/implementation.md): memory/scratch/letters have a "later" a
 7. **Skip deferred items (§12a).** Don't work on anything outside the 15 Story V2 scenes unless Parker asks (decision 2026-10-30).
 
 ## 12. Current status and open items (as of 2026-10-31)
+- **2026-12-30 — AGENTS.md approved-plan sync (branch `docs/sync-approved-plan-merge`):** Drop the local 08:00–23:00 ICT merge/deploy window and quiet-hours text from `AGENTS.md`; add the approved-plan merge exception under the in-force approved-plan entry of the exceptions register in `<private-memory-repo>`. Agent docs only; no site or `content.json` changes.
 - **2026-12-04 — Agent-neutral skills (branch `docs/agent-neutral-skills`):** Repo playbooks under [`.agents/skills/`](.agents/skills/); [`.claude/skills`](.claude/skills) is a relative symlink for Claude Code only. [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) updated. Agent layout/docs only; no site or `content.json` changes.
 - **2026-12-04 — Agent docs (branch `docs/agent-presentation-skills`):** Root [README.md](README.md) adds a Start here table; [docs/README.md](docs/README.md) indexes documentation; [CLAUDE.md](CLAUDE.md) is the Claude entry point; [AGENTS.md](AGENTS.md) links optional [`.claude/skills/`](.claude/skills/) playbooks (`lilj-content-facts`, `story-v2-qa`, `lilj-context-pr`). No site behavior or `content.json` changes.
 - 2026-11-18: The Story V2 journey check now fixes both clocks for its pre-unlock assertion; browser behavior and the at/after-unlock assertions are unchanged.
@@ -145,6 +146,7 @@ Parker's decision (2026-10-30): anything not shown in the 15 Story V2 scenes (§
 
 ## 13. Changelog
 
+- 2026-12-30: Sync `AGENTS.md` with the approved-plan merge wording and remove the stale ICT merge-window and quiet-hours bullets. Docs only.
 - 2026-12-04: Move repo playbooks to `.agents/skills/`; `.claude/skills` symlinks there; refresh AGENTS.md and CLAUDE.md for agent-neutral layout. Docs only.
 - 2026-12-04: Add CLAUDE.md, docs/README.md, README Start here table, AGENTS.md Skills pointer, and three `.claude/skills/` playbooks for content facts, Story V2 QA, and PR/context hygiene. Docs only.
 - 2026-11-18: Document Parker’s task-scoped full decision authority in AGENTS.md and link it from the README; all existing gates remain mandatory. No runtime change.

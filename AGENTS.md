@@ -6,7 +6,7 @@ Read `PROJECT_CONTEXT.md` in full before doing anything. Read `docs/LESSONS.md` 
 
 When Parker assigns a task with “có toàn quyền quyết định” to a Grok Bot assistant or the Parker Telegram bot, it may assign T3 coding and review, choose next steps, coordinate bots and threads, merge, deploy, and re-test that task without asking again.
 At task start, check required permissions and access; ask Parker once, immediately, for exactly what is missing.
-Every existing gate and ban remains mandatory: green CI, review with no P0–P2 findings, privacy, PR #50 backups/rollback/startup logs, 08:00–23:00 ICT merges/deploys, pinned T3 threads, interview-senior-fe PR #27, no paid runners, same-PR README/help updates, and quiet hours. See [COMMON_RULES §3](<private-memory-repo>/rules/COMMON_RULES.md#3-merging-absolute).
+Every existing gate and ban remains mandatory: green CI, review with no P0–P2 findings, privacy, PR #50 backups/rollback/startup logs, pinned T3 threads, interview-senior-fe PR #27, no paid runners, and same-PR README/help updates. See [COMMON_RULES §3](<private-memory-repo>/rules/COMMON_RULES.md#3-merging-absolute).
 
 ## Start and scope
 - Work in a T3 worktree on a task branch, never in the main checkout or on `main`/`master`. One task = one branch/worktree = one PR.
@@ -34,7 +34,7 @@ Every existing gate and ban remains mandatory: green CI, review with no P0–P2 
 - Preserve the parallel and sharded design in `story-v2-verify.yml`: shared setup, npm cache, stale PR cancellation, timeouts, and diagnostic logs/screenshots.
 
 ## PRs
-- Use a `<type>/<topic>` branch, one PR, a plain-sentence title, and merge commits. Never merge or deploy to `main`; Parker merges only after explicitly saying “merge”.
+- Use a `<type>/<topic>` branch, one PR, a plain-sentence title, and merge commits. Never merge or deploy to `main`; Parker merges only after explicitly saying “merge”. Exception: the T3 lead named in an approved master plan may merge an in-scope PR, including one that deploys to production, under the approved-plan entry of the exceptions register in `<private-memory-repo>`.
 - Every PR with changes outside `docs/` must update `PROJECT_CONTEXT.md` §12 status and §13 changelog. `context-check` checks the file update, not those sections; `skip-context` bypasses it.
 
 ## Skills
